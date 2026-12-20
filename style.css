@@ -120,3 +120,4 @@ body{background:var(--pg)}
 .parts>div:hover h3{color:var(--accent)}
 #askus{color:#fff}#askus .chips button{border-color:#8d99f5}#askus .chips button:hover{border-color:#fff}
 .con{box-shadow:0 0 0 1px var(--line),0 10px 30px #0b0d3314}
+footer .social{display:inline-flex;width:max-content;margin-top:8px;color:#cfd2ea}footer .social:hover{color:#fff}
